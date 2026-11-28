@@ -1,0 +1,19 @@
+# Entorno de Python
+venv/
+__pycache__/
+*.pyc
+
+# Credenciales de Telegram (TOKEN y CHAT_ID): nunca se suben
+secretos.py
+
+# Lo que el sistema genera mientras corre
+evidencia/
+evidencia_demo/
+historial.csv
+resultados/prueba_camara/tmp_*
+datos/descargas/
+
+# Pesos intermedios del entrenamiento (el modelo final va en modelos/rostronet.onnx)
+*.pt
+*.pth
+*.ckpt

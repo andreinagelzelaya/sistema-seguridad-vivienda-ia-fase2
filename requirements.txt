@@ -1,0 +1,13 @@
+# Probado con Python 3.12.10 (PC de casa) y 3.14.7 (laptop) en Windows 11
+opencv-python==5.0.0.93
+numpy==2.5.4
+requests==2.34.2
+pillow==13.0.0
+
+# Solo para las figuras del articulo (figuras_paper.py)
+matplotlib==3.11.2
+scikit-learn==1.9.1
+
+# Solo para entrenar (entrenar.py): PyTorch se instala aparte, porque el
+# comando cambia segun la computadora tenga GPU NVIDIA o no. Ver el README.
+#   probado con torch 2.15.0 y onnx 1.23

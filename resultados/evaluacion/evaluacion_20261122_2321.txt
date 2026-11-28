@@ -1,0 +1,39 @@
+EVALUACION CON ROSTROS REALES - 20261122_2321
+Modelo: modelos/rostronet.onnx   Dueno: andrei
+Las sesiones 'prueba*' no entran en ninguna plantilla ni se usan al entrenar: son el examen.
+
+Fotos del dueno: 600 en 4 sesiones.   Fotos de otras personas: 13233 de 1 personas.
+
+AUC: 0.9959
+Punto de error igual (EER): 2.28% con umbral 0.475
+
+Umbral | aceptacion correcta (dueno) | falsa aceptacion (otros)
+ 0.440 |   98.83% |    4.97%   (primer umbral con falsa aceptacion <= 5.0%)
+ 0.511 |   94.17% |    0.99%   (primer umbral con falsa aceptacion <= 1.0%)
+ 0.576 |   87.00% |    0.10%   (primer umbral con falsa aceptacion <= 0.1%)
+ 0.628 |   81.33% |    0.00%   (primer umbral con falsa aceptacion <= 0.0%)
+
+Umbral sugerido (falsa aceptacion <= 1 %): 0.511
+  -> pon en config.py:  UMBRAL_PARECIDO = 0.51
+
+DUENO por sesion (parecido con la plantilla de las OTRAS sesiones; umbral 0.511):
+sesion | fotos | parecido medio | minimo | aceptadas
+          entrada_hoodie |  150 | 0.638 | 0.419 |   86.7%
+          entrada_lentes |  150 | 0.716 | 0.435 |   96.0%
+      entrada_sin_lentes |  150 | 0.777 | 0.142 |   96.7%
+          prueba_entrada |  150 | 0.718 | 0.463 |   97.3%
+                   TOTAL |  600 | 0.712 | 0.142 |   94.2%
+
+OTRAS PERSONAS (parecido con la plantilla del dueno):
+persona | fotos | parecido medio | maximo | aceptadas por error
+                     lfw | 13233 | 0.263 | 0.628 |    1.0%
+                   TOTAL | 13233 | 0.263 | 0.628 |    1.0%
+
+lfw: 5749 personas. Las 5 que mas se parecen al dueno (mejor foto):
+   dan_dickau                       0.628   <- ACEPTADA
+   mike_weir                        0.609   <- ACEPTADA
+   aron_ralston                     0.608   <- ACEPTADA
+   jorge_arce                       0.608   <- ACEPTADA
+   mark_wahlberg                    0.605   <- ACEPTADA
+
+EXAMEN (sesiones prueba_entrada): 150 fotos, parecido medio 0.718, aceptadas 97.3% con umbral 0.511

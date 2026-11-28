@@ -1,0 +1,20 @@
+{
+  "datos": "datos/digiface",
+  "reales": null,
+  "epocas": 24,
+  "lote": 128,
+  "lr": 0.05,
+  "ids_val": 400,
+  "max_ids": 0,
+  "hilos": 8,
+  "semilla": 0,
+  "continuar": null,
+  "identidades": 3600,
+  "imagenes": 259200,
+  "ids_validacion": 400,
+  "parametros_red": 11468800,
+  "dispositivo": "cuda",
+  "torch": "2.15.0+cu132",
+  "margen_s": 32.0,
+  "margen_m": 0.35
+}

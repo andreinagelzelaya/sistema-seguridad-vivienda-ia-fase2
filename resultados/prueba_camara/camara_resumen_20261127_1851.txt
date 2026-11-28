@@ -1,0 +1,57 @@
+RESUMEN PRUEBA DE CAMARA v2 - 20261127_1851
+Parametros: umbral=0.51, margen_duda=0.1, frames=10, ensayos/clase=6, duracion=15.0s, condicion=luz artificial (foco), noche
+
+Fotogramas analizados: 2681
+Exactitud global: 80.08% (2147/2681)
+Exactitud sin contar los dudosos: 93.43% (383 fotogramas dudosos = 14.3%)
+
+Matriz de confusion (filas = real, columnas = predicho):
+                 vacio     dueno   externo    dudoso
+     vacio         894         0         0         0
+     dueno          11       875         4         3
+   externo          15       121       378       380
+
+Por clase: precision | sensibilidad | F1
+     vacio: 97.17% | 100.00% | 0.986
+     dueno: 87.85% | 97.98% | 0.926
+   externo: 98.95% | 42.28% | 0.592
+F1 macro: 0.835
+
+Parecido con la plantilla del dueno (fotogramas con rostro): media | min | max | n
+     dueno: 0.750 | 0.257 | 0.876 | 882
+   externo: 0.416 | 0.081 | 0.625 | 879
+
+Detector YuNet: media 27.6 ms, DE 2.8, p95 29.5 ms
+RostroNet (con espejo): media 26.6 ms, DE 2.6, p95 27.7 ms
+FPS de procesamiento: media 10.0 (min 9.9, max 10.0)
+
+Capa de verificacion por ensayo (avisos = dueno/externo confirmados):
+ensayo | real | t_confirmacion | avisos_correctos | avisos_incorrectos | cambios_sin_filtro | avisos_incorrectos_sin_filtro
+     1 |   vacio |       3.12 s |   0 |   0 |    0 |    0
+     2 |   vacio |       3.10 s |   0 |   0 |    0 |    0
+     3 |   vacio |       3.10 s |   0 |   0 |    0 |    0
+     4 |   vacio |       3.12 s |   0 |   0 |    0 |    0
+     5 |   vacio |       3.10 s |   0 |   0 |    0 |    0
+     6 |   vacio |       3.10 s |   0 |   0 |    0 |    0
+     7 |   dueno |       1.10 s |   1 |   0 |    0 |    0
+     8 |   dueno |       0.99 s |   1 |   0 |    4 |    2
+     9 |   dueno |       1.00 s |   1 |   0 |    0 |    0
+    10 |   dueno |       1.00 s |   1 |   0 |    0 |    0
+    11 |   dueno |       1.01 s |   1 |   0 |    6 |    3
+    12 |   dueno |       0.99 s |   1 |   0 |    0 |    0
+    13 | externo |       7.90 s |   1 |   0 |   18 |    8
+    14 | externo |  no confirmo |   0 |   0 |   41 |   21
+    15 | externo |       5.00 s |   1 |   0 |    2 |    1
+    16 | externo |       9.21 s |   1 |   0 |    6 |    3
+    17 | externo |       1.00 s |   1 |   0 |    0 |    0
+    18 | externo |  no confirmo |   0 |   1 |   26 |   13
+TOTAL avisos correctos con filtro: 10
+TOTAL avisos incorrectos: con filtro 1  vs  sin filtro 51
+TOTAL cambios de clase sin filtro: 103
+Tiempo hasta confirmar (dueno/externo): media 2.92 s, min 0.99, max 9.21
+
+Latencia Telegram (s): tipo | n | media | min | max | exitos
+ texto | 10 | 5.24 | 0.92 | 22.04 | 10/10
+  foto | 5 | 6.12 | 1.75 | 23.52 | 5/5
+ video | 3 | 5.56 | 5.26 | 5.92 | 3/3
+Tamano video 8 s: media 1041 KB
