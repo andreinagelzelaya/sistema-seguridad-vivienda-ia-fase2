@@ -8,7 +8,7 @@ La primera fase está en [sistema-seguridad-vivienda-ia](https://github.com/andr
 ## Entregables
 
 - 📄 **Artículo científico:** [DOCUMENTS/Articulo_Seguridad_Vivienda_IA_v2.pdf](DOCUMENTS/Articulo_Seguridad_Vivienda_IA_v2.pdf) ([.docx](DOCUMENTS/Articulo_Seguridad_Vivienda_IA_v2.docx))
-- 📊 **Presentación:** [DOCUMENTS/Presentacion_Seguridad_IA_v2.pptx](DOCUMENTS/Presentacion_Seguridad_IA_v2.pptx)
+- 📊 **Presentación:** [DOCUMENTS/Presentacion_Seguridad_IA_v2.pdf](DOCUMENTS/Presentacion_Seguridad_IA_v2.pdf) ([.pptx](DOCUMENTS/Presentacion_Seguridad_IA_v2.pptx))
 - 🎥 **Video de demostración:** [DOCUMENTS/demo_sistema_v2.mp4](DOCUMENTS/demo_sistema_v2.mp4)
 - 💻 **Código:** los archivos de este repositorio (instrucciones abajo).
 
