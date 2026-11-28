@@ -69,7 +69,7 @@ Lo único que no se sube es `secretos.py` (el TOKEN y el CHAT_ID del bot).
 | Carpeta | Qué es | Para qué se usó |
 |---|---|---|
 | `datos/rostros/andrei/` | 600 fotos del dueño en 4 sesiones (con lentes, sin lentes, hoodie y `prueba_entrada`). | Plantilla del dueño y examen (la sesión `prueba_entrada` no entra en la plantilla). |
-| `datos/rostros/german/`, `negro/`, `pichon/` | Fotos de las 3 personas registradas desde Telegram. | Reconocer a los conocidos sin reentrenar. |
+| `datos/rostros/german/`, `ezequiel/`, `pichon/` | Fotos de las 3 personas registradas desde Telegram. | Reconocer a los conocidos sin reentrenar. |
 | `datos/plantillas.npz` · `datos/registrados.txt` | El vector promedio de cada conocido y la lista de registrados. | Lo que el sistema compara en vivo. |
 | `datos/otros/lfw/` | 13 233 rostros de 5 749 personas de LFW, ya recortados. | Medir cuántas veces confunde a otra persona con el dueño. |
 | `datos/digiface_muestra/` | Muestra de DigiFace-1M: 40 personas × 72 imágenes. | Ver cómo es la base con la que se entrenó la red. |
